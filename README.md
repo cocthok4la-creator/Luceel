@@ -4,7 +4,7 @@ Free, simple web tools that run in your browser: no sign-up, no installs.
 
 Live site: [luceel.in](https://luceel.in/)
 
-## Tools
+## Tools 
 
 - **Resume builder:** build, tailor and export resumes (PDF, Word, text) in many languages, with an ATS check, job match and a built-in job tracker.
 - **Luceel Mark:** make clean, scannable QR codes for links, Wi-Fi, WhatsApp, UPI payments and more, then download as PNG, SVG or PDF.
